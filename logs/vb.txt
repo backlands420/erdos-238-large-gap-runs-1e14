@@ -1,0 +1,17 @@
+D=2 R=565 first=74668675816279 last=74668675834661 mingap=4 gap_before=2 gap_after=2 primes_in_span=565 OK
+D=4 R=290 first=12347494945523 last=12347494954241 mingap=6 gap_before=4 gap_after=2 primes_in_span=290 OK
+D=6 R=149 first=75118684566313 last=75118684571621 mingap=8 gap_before=6 gap_after=6 primes_in_span=149 OK
+D=8 R=120 first=82225150399459 last=82225150404037 mingap=10 gap_before=8 gap_after=4 primes_in_span=120 OK
+D=10 R=101 first=88567007394661 last=88567007398759 mingap=12 gap_before=2 gap_after=4 primes_in_span=101 OK
+D=12 R=76 first=63681488172377 last=63681488175637 mingap=14 gap_before=6 gap_after=10 primes_in_span=76 OK
+D=14 R=65 first=65059954207961 last=65059954210871 mingap=18 gap_before=12 gap_after=2 primes_in_span=65 OK
+D=16 R=65 first=65059954207961 last=65059954210871 mingap=18 gap_before=12 gap_after=2 primes_in_span=65 OK
+D=18 R=49 first=24627020854907 last=24627020856923 mingap=20 gap_before=4 gap_after=14 primes_in_span=49 OK
+D=20 R=46 first=88162130522077 last=88162130524423 mingap=22 gap_before=20 gap_after=4 primes_in_span=46 OK
+D=30 R=28 first=57049496095477 last=57049496097049 mingap=32 gap_before=8 gap_after=4 primes_in_span=28 OK
+D=40 R=22 first=54475305203723 last=54475305205159 mingap=42 gap_before=22 gap_after=4 primes_in_span=22 OK
+D=50 R=17 first=53098951227937 last=53098951229153 mingap=54 gap_before=38 gap_after=8 primes_in_span=17 OK
+D=60 R=14 first=53600065680761 last=53600065681891 mingap=72 gap_before=4 gap_after=22 primes_in_span=14 OK
+D=80 R=11 first=36244171466077 last=36244171467041 mingap=82 gap_before=26 gap_after=6 primes_in_span=11 OK
+D=100 R=9 first=68231162904857 last=68231162905999 mingap=104 gap_before=34 gap_after=34 primes_in_span=9 OK
+ALL OK
